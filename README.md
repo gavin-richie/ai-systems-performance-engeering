@@ -1,6 +1,6 @@
 # AI Systems Performance Engineering 中英对照翻译
 
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-brightgreen)](https://github.com/PhilCuriosity/ai-systems-performance-engeering)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-Live-brightgreen)](https://github.com/gavin-richie/ai-systems-performance-engeering)
 [![License](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 > **AI Systems Performance Engineering (Chris Fregly)** 中英对照翻译项目
@@ -80,7 +80,7 @@
 
 ```bash
 # 克隆仓库
-git clone https://github.com/PhilCuriosity/ai-systems-performance-engeering.git
+git clone https://github.com/gavin-richie/ai-systems-performance-engeering.git
 cd ai-systems-performance-engeering
 
 # 安装依赖
@@ -98,9 +98,9 @@ mkdocs serve
 
 本项目欢迎各种形式的贡献：
 
-- 🐛 **报告错误** - 发现问题请提 [PR](https://github.com/PhilCuriosity/ai-systems-performance-engeering/pulls)
-- 📝 **改进翻译** - 翻译不准确的地方欢迎 [PR](https://github.com/PhilCuriosity/ai-systems-performance-engeering/pulls)
-- 💡 **功能建议** - 有新功能想法请提交 [Issue](https://github.com/PhilCuriosity/ai-systems-performance-engeering/issues)
+- 🐛 **报告错误** - 发现问题请提 [PR](https://github.com/gavin-richie/ai-systems-performance-engeering/pulls)
+- 📝 **改进翻译** - 翻译不准确的地方欢迎 [PR](https://github.com/gavin-richie/ai-systems-performance-engeering/pulls)
+- 💡 **功能建议** - 有新功能想法请提交 [Issue](https://github.com/gavin-richie/ai-systems-performance-engeering/issues)
 
 ---
 
